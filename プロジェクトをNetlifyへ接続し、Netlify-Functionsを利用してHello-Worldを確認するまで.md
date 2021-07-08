@@ -7,11 +7,12 @@
 6. GitHubリポジトリとNetlifyを紐付ける。
 7. サイトをデプロイする。
 8. サイトのFunctionsのタブを開き、案内に従ってNetlify CLIのインストール
-9. Functionsの初期化 ←今ここ
-
+9. Functionsの初期化
+10. 変更をコミット、リモートリポジトリにpush(つまりNetlifyへのデプロイ)
+11. FunctionsのURLが表示されるので確認。
+12. ローカルで開発していくために`netlify dev`でローカル開発環境を立ち上げる。
 
 # ハマりどころ
 1. Netlifyデプロイ時の設定  
 GitHub Pagesを使っていたならば、Netlifyへデプロイする前にGitHubにデプロイするための記述を消す。
 これを怠っているとNetlifyでデプロイしても公開先URLにアクセスしても画面に何も表示されず真っ白になる。
-2. 
