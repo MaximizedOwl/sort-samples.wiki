@@ -16,3 +16,5 @@
 1. Netlifyデプロイ時の設定  
 GitHub Pagesを使っていたならば、Netlifyへデプロイする前にGitHubにデプロイするための記述を消す。
 これを怠っているとNetlifyでデプロイしても公開先URLにアクセスしても画面に何も表示されず真っ白になる。
+2. ローカル開発環境でのFunctionsのアクセス先  
+http://localhost:8888/.netlify/functions/sort-samples になる。
